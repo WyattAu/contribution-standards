@@ -1,0 +1,20 @@
+> llms.txt — WyattAu contribution-standards canon. The upstream-
+> contribution doctrine: commitment ladder (R0 diagnosis through R3
+> code PR), the Tier-1 human-oversight gate, repro and root-cause
+> discipline, upstream conformance, reputation rules, and closure.
+> Consume CONTRIBUTION-CORE.md for the canon and
+> docs/UPSTREAM-LEDGER.md for live engagement state.
+
+# contribution-standards
+
+## Canon
+
+- [CONTRIBUTION-CORE](CONTRIBUTION-CORE.md): normative rules REQ-C1..C8 with oracle lines.
+
+## State
+
+- [UPSTREAM-LEDGER](docs/UPSTREAM-LEDGER.md): one row per upstream engagement.
+
+## Decisions
+
+- [ADR-0001](docs/adr/0001-founding-incident-quinn-2992-agent-authored-pr-rejected.md): founding incident; the human-oversight gate.
